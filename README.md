@@ -1,0 +1,1 @@
+Welcome to 2048.py - an implementation of the classic '2048' puzzle game using the Pygame library in Python. The code is viewable here in this repository, and the executable version is available on the itch.io page.
